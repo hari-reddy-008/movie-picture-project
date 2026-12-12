@@ -20,6 +20,7 @@ env:
   AWS_REGION: us-east-1
   ECR_REPOSITORY: backend
   EKS_CLUSTER_NAME: cluster
+  CFLAGS: "-Wno-error=incompatible-pointer-types"
 
 jobs:
   lint:

@@ -12,6 +12,9 @@ on:
 permissions:
   contents: read
 
+env:
+  CFLAGS: "-Wno-error=incompatible-pointer-types"
+
 concurrency:
   group: backend-ci-${{ github.ref }}
   cancel-in-progress: true

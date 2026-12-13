@@ -2,10 +2,10 @@
 
 You've been brought on as the DevOps resource for a development team that manages a web application that is a catalog of Movie Picture movies. They're in dire need of automating their development workflows in hopes of accelerating their release cycle. They'd like to use Github Actions to automate testing, building and deploying their applications to an existing Kubernetes cluster.
 
-Name :- Hari Teja Reddy
-Github-repo:- https://github.com/hari-reddy-008/movie-picture-project
-Frontend_url :- http://ad053c1c6282048c8a7e1b496c9bf75f-581866544.us-east-1.elb.amazonaws.com/
-Backend_url:- http://a43ff45fd135d4368a60f2d53cf4f953-1449891056.us-east-1.elb.amazonaws.com/movies/
+- Name :- Hari Teja Reddy
+- Github-repo:- https://github.com/hari-reddy-008/movie-picture-project
+- Frontend_url :- http://ad053c1c6282048c8a7e1b496c9bf75f-581866544.us-east-1.elb.amazonaws.com/
+- Backend_url:- http://a43ff45fd135d4368a60f2d53cf4f953-1449891056.us-east-1.elb.amazonaws.com/movies/
 
 The team's project is comprised of 2 application.
 
